@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# weather-forecast-service
-Weather Forecast Service
-=======
 # Weather Forecast Service
 
 A Go HTTP service that returns weather forecasts using the National Weather Service (NWS) API. Pass in latitude/longitude and get back today's forecast with a temperature category.
@@ -105,4 +101,3 @@ make test
 - Uses the NWS API — only works for US locations
 - Temperatures are in Fahrenheit
 - Returns today's forecast, falls back to first available period
->>>>>>> ad31e1b (Initial commit: weather forecast service)
